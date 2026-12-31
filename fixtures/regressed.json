@@ -1,0 +1,71 @@
+{
+  "policy_id": "lab-regressed",
+  "rules": [
+    {
+      "actions": [
+        "read"
+      ],
+      "effect": "allow",
+      "id": "lab-admin-read",
+      "kind": "human",
+      "requires": [],
+      "resources": [
+        "lab-admin-a",
+        "lab-admin-b"
+      ],
+      "roles": [
+        "lab-operator"
+      ]
+    },
+    {
+      "actions": [
+        "write"
+      ],
+      "effect": "allow",
+      "id": "lab-admin-write",
+      "kind": "human",
+      "requires": [],
+      "resources": [
+        "lab-admin-a",
+        "lab-admin-b"
+      ],
+      "roles": [
+        "lab-operator"
+      ]
+    },
+    {
+      "actions": [
+        "read"
+      ],
+      "effect": "allow",
+      "id": "lab-report-read",
+      "kind": "human",
+      "requires": [],
+      "resources": [
+        "lab-report-a",
+        "lab-report-b"
+      ],
+      "roles": [
+        "lab-auditor",
+        "lab-support"
+      ]
+    },
+    {
+      "actions": [
+        "write"
+      ],
+      "effect": "deny",
+      "id": "lab-restrict-audit-write",
+      "kind": "human",
+      "requires": [],
+      "resources": [
+        "lab-admin-a",
+        "lab-admin-b"
+      ],
+      "roles": [
+        "lab-auditor"
+      ]
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "scenarios": [
+    {
+      "blockers": [],
+      "cases": 19872,
+      "decision": "READY_FOR_INDEPENDENT_REVIEW",
+      "pass": true,
+      "report_sha256": "9d48bf5c7c297359c43cb4543214233e6150a29e0c1bd8f5ecd947bf3927b96d",
+      "scenario": "candidate",
+      "transitions": {
+        "ALLOW_TO_ALLOW": 64,
+        "ALLOW_TO_DENY": 16,
+        "DENY_TO_ALLOW": 0,
+        "DENY_TO_DENY": 19792
+      }
+    },
+    {
+      "blockers": [
+        "ACCESS_EXPANSION"
+      ],
+      "cases": 19872,
+      "decision": "HOLD",
+      "pass": true,
+      "report_sha256": "337d1146697955f686b23cd2d458932562679e2898bde8f5da4fa116dd885c41",
+      "scenario": "expanded",
+      "transitions": {
+        "ALLOW_TO_ALLOW": 80,
+        "ALLOW_TO_DENY": 0,
+        "DENY_TO_ALLOW": 8,
+        "DENY_TO_DENY": 19784
+      }
+    },
+    {
+      "blockers": [
+        "REQUIRED_ACCESS_REGRESSION"
+      ],
+      "cases": 19872,
+      "decision": "HOLD",
+      "pass": true,
+      "report_sha256": "1c57201a32e8cd31aee878f07a26c615018d057906ecc8e9a1e5239cef9f4663",
+      "scenario": "regressed",
+      "transitions": {
+        "ALLOW_TO_ALLOW": 64,
+        "ALLOW_TO_DENY": 16,
+        "DENY_TO_ALLOW": 0,
+        "DENY_TO_DENY": 19792
+      }
+    },
+    {
+      "blockers": [],
+      "cases": 19872,
+      "decision": "READY_FOR_INDEPENDENT_REVIEW",
+      "pass": true,
+      "report_sha256": "85c400404c880c0cc2c779f5709b2c599e05d79c992a59727ae65074ad2b2a92",
+      "scenario": "conflict",
+      "transitions": {
+        "ALLOW_TO_ALLOW": 80,
+        "ALLOW_TO_DENY": 0,
+        "DENY_TO_ALLOW": 0,
+        "DENY_TO_DENY": 19792
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "action": "read",
+  "attestation_tick": null,
+  "authenticated": true,
+  "enabled": true,
+  "ingress": "broker",
+  "kind": "human",
+  "mfa_tick": 98,
+  "now": 100,
+  "origin_verified": true,
+  "resource": "lab-admin-a",
+  "role": "lab-operator",
+  "scopes": [
+    "lab.read"
+  ],
+  "session_tick": 95,
+  "subject": "lab-subject-human",
+  "tenant": "lab-a"
+}
